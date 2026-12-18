@@ -1,0 +1,6 @@
+{
+  "name": "2 Bears Cribbage",
+  "description": "2 Bears Cribbage — Cozy, tactile two-player mobile cribbage card game with authentic pegging board, drag-and-drop plays, and customizable house rules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
